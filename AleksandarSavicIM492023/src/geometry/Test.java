@@ -1,5 +1,7 @@
 package geometry;
 
+import java.util.ArrayList;
+
 public class Test {
 
 	public static void main(String[] args) {
@@ -39,7 +41,16 @@ public class Test {
 		
 //		startPoint: (100,0), endPoint: (0,0)
 		System.out.println("Duzina linije l1 je: " + l1.length());
-	
+		
+/*		ArrayList<> <Point> points = new ArrayList<Point>();
+		p1 = new Point(100, 100);
+		p2 = new Point(200, 200);
+		Point p3 = new Point(300, 300);
+		Point p4 = new Point(250, 250);
+		points.add(p4);
+		points.add(p2);
+		points.add(p1);
+		points.add(p3); */
 		
 	}
 

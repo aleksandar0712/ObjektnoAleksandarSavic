@@ -11,7 +11,7 @@ public class Main {
 		System.out.println("");
 		int a;
 		int b;
-		boolean a;
+//		boolean a;
 
 	}
 

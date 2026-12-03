@@ -19,7 +19,7 @@ public class TestDrawing extends JPanel {
 
 
 	public void paint(Graphics g) {
-		g.setColor(Color.blue);
+/*		g.setColor(Color.blue);
 		
 		Point p = new Point(300, 300);
 		p.draw(g);
@@ -32,15 +32,37 @@ public class TestDrawing extends JPanel {
 		g.setColor(Color.green);
 		r1.draw(g);
 		
-//		Rectangle r2 = new Rectangle(p, -50, -50);
-//		g.setColor(Color.orange);
-//		r2.draw(g);
+		Rectangle r2 = new Rectangle(p, -50, -50);
+		g.setColor(Color.orange);
+		r2.draw(g);
 		
 		Rectangle r2 = new Rectangle(new Point(100, 100), 100, 100);
 		Circle c1 = new Circle(new Point(150, 150), 50);
 		g.setColor(Color.orange);
 		r2.draw(g);
 		c1.draw(g);
+		
+		g.setColor(Color.MAGENTA);
+		c1.moveBy(200, 0);
+		c1.draw(g);
+		
+		g.setColor(Color.CYAN);
+		c1.moveTo(500, 300);
+		c1.draw(g); */
+		
+		
+		Rectangle r = new Rectangle (new Point(200, 200), 100, 100);
+		g.setColor(Color.yellow);
+		r.draw(g);
+		
+		Circle c = new Circle ();
+		g.setColor(Color.blue);
+		
+		int radius = (int) ((r.getWidth() * Math.sqrt(2)) / 2);
+		Point center = new Point(r.getUpperLeft().getX() + radius, r.getUpperLeft().getY() + radius);
+		c.setCenter(center);
+		c.setRadius(radius);
+		c.draw(g);
 	}
 	
 }
